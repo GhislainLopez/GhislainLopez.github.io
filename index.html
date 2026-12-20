@@ -257,7 +257,25 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
       }
     ],
     powerbi: [
-      // Add your Power BI projects here, in the same format as above.
+      {
+        id: "feedback-complaints",
+        title: "Community feedback and complaints",
+        story: [
+          "People served by the program could share feedback, complaints and requests through several channels. Staff recorded each one in a KoboToolbox form. Managers needed to see how many came in, from whom, what they were about, and how many were still waiting for an answer."
+        ],
+        built: [
+          "Power Query connected directly to the KoboToolbox export, so a refresh pulls in new records",
+          "A date table and DAX measures for feedback received, resolved (closed, or referred and closed) and still pending",
+          "A measure for each of the eight feedback categories, from appreciation and suggestions to requests for support and protection issues",
+          "An overview page with feedback received, resolved and pending, a monthly trend, and breakdowns by region, sex and type of informant, filtered by quarter",
+          "A detail page covering categories, urgency, sensitive feedback, age and sex, group category and status, with buttons to move between the two pages"
+        ],
+        media: [
+          {type:"image", label:"Overview", src:"images/feedback-overview.png", alt:"Feedback and complaints dashboard, overview page"},
+          {type:"image", label:"Details", src:"images/feedback-details.png", alt:"Feedback and complaints dashboard, detail page"},
+          {type:"video", label:"Exploring the report", src:"videos/feedback-dashboard.mp4", poster:"images/feedback-overview.png"}
+        ]
+      }
     ]
   };
 
