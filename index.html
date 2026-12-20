@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takougang Fossi Ghislain Lopez | Data Analyst</title>
+<meta name="claude:search" content="A personal portfolio website for a data analyst, written in the first person. Visitors read his story, browse Excel and Power BI projects with screenshots and short demo videos, and scroll through his work history and certifications. Warm white page with deep teal headings, marigold highlights and the Aptos font, like a personal homepage or online resume.">
+<meta name="description" content="Data analyst in Toronto with seven years of experience building dashboards and reports for NGOs in Cameroon.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191b);--soft:light-dark(#f3f7f7,#172326);--ink:light-dark(#1f2a2e,#e8eeee);--mute:light-dark(#56656a,#a9b7ba);--teal:light-dark(#0f5e63,#5fc2c6);--sun:#f4b400;--line:light-dark(#dde6e7,#26363a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Aptos,"Segoe UI",system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Aptos Display",Aptos,"Segoe UI",system-ui,-apple-system,sans-serif;font-weight:600;line-height:1.1;margin:0;color:var(--teal)}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:14px}
+a{color:var(--teal)}
+p{margin:0 0 14px;max-width:66ch}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+mark{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--sun) 55%,transparent) 58%);color:inherit;padding:0 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;flex-wrap:wrap}
+header .me{font-family:"Aptos Display",Aptos,"Segoe UI",system-ui,sans-serif;font-weight:600;font-size:19px;text-decoration:none;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
+</style>
+<header><div class="wrap"><a class="me" href="#top">Lopez</a><nav><a href="#excel">Excel</a><a href="#powerbi">Power BI</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;align-items:center}
+.hello{font-size:18px;color:var(--mute);margin-bottom:8px}
+.hero h1{font-size:clamp(38px,5.6vw,58px);margin-bottom:22px}
+.hero p{font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--teal);color:var(--teal)}
+.btn.main{background:var(--teal);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.portrait{position:relative;justify-self:center;width:min(100%,380px)}
+.portrait .card{position:relative}
+.portrait .card::before{content:"";position:absolute;inset:18px -16px -16px 18px;background:var(--sun);border-radius:28px}
+.portrait .frame{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--teal);display:grid;place-items:center}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait .ini{font-family:"Aptos Display",Aptos,"Segoe UI",system-ui,sans-serif;font-size:96px;color:var(--bg)}
+.portrait figcaption{margin-top:28px;font-size:15px;color:var(--mute);text-align:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:40px}.portrait{width:min(78%,320px)}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="hello">Hi, I'm</div>
+    <h1>Takougang Fossi Ghislain Lopez</h1>
+    <p>I spent seven years working with NGOs in Cameroon, including the French Red Cross and Action Against Hunger. My job was to make sure the numbers reaching managers and donors were <mark>complete, correct and easy to read</mark>.</p>
+    <p>Most of that work happened in Power BI and Excel. I also design data collection forms that catch errors before they reach the database, and I explain results in plain language to people who don't work with data. I now live in Toronto and I'm looking for a data analyst role.</p>
+    <div class="acts"><a class="btn main" href="#excel">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <figure class="portrait"><div class="card"><div class="frame" id="photo"><span class="ini">GT</span></div></div><figcaption>Toronto, Ontario</figcaption></figure>
+</div></section>
+
+<style>
+.do{background:var(--soft);padding:60px 0}
+.do .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:10px}
+.do h3{font-size:23px;margin-bottom:10px}
+.do p{font-size:16.5px;color:var(--ink)}
+@media(max-width:820px){.do .grid{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="do"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="grid">
+    <div><h3>Power BI dashboards</h3><p>I've built dashboards that track anywhere from 30 to over 100 KPIs. The largest, for a USAID/PEPFAR-funded program, cut the time needed to produce donor reports and made the figures more reliable.</p></div>
+    <div><h3>Data quality from the start</h3><p>In KoboToolbox and ODK forms, I add validation rules so mistakes are caught in the field. In Excel, I use Power Query, data validation and VBA macros to check entries as they come in and calculate indicators automatically.</p></div>
+    <div><h3>Explaining the results</h3><p>I present findings to managers, partners and health authorities without jargon. At the National Episcopal Conference of Cameroon, I also trained and supervised a team of 13: four coordinators and nine data-entry clerks.</p></div>
+  </div>
+</div></section>
+
+<style>
+.work{padding:72px 0 56px}
+.work.alt{background:var(--soft)}
+.lead{color:var(--mute);font-size:18px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:44px;margin-top:34px;padding-top:34px;border-top:1px solid var(--line);align-items:start}
+.case:first-child{border-top:0;padding-top:0}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}}
+.case h3{font-size:clamp(25px,3vw,31px);margin-bottom:16px}
+.tag{font-size:15px;color:var(--mute);margin-bottom:18px}
+.case h4{font-size:16px;margin:22px 0 6px;color:var(--ink)}
+.case ul{margin:0;padding-left:20px}
+.case li{margin-bottom:6px}
+.small{font-size:15px;color:var(--mute);border-left:3px solid var(--sun);padding-left:12px;margin-top:22px}
+.views{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.views button{font:inherit;font-size:15.5px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.views button svg{width:12px;height:12px;fill:currentColor}
+.views button[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.views button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.shot{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--soft);aspect-ratio:16/9;display:grid;place-items:center;box-shadow:0 18px 40px -24px rgba(15,94,99,.45)}
+.shot img{width:100%;height:100%;object-fit:contain;background:#fff;display:block;cursor:zoom-in}
+.shot video,.shot iframe{width:100%;height:100%;display:block;background:#000;border:0}
+.cap{font-size:15px;color:var(--mute);margin-top:10px}
+.ph{padding:24px;text-align:center;color:var(--mute);font-size:15px}
+.ph code{display:block;color:var(--teal);font-size:14px;margin-top:4px}
+.empty{margin-top:26px;padding:22px 24px;border-radius:16px;background:var(--bg);border:1px dashed var(--line);max-width:none}
+</style>
+<section class="work" id="excel"><div class="wrap">
+  <h2>Excel projects</h2>
+  <p class="lead">Excel tools I built for field programs in Cameroon.</p>
+  <div id="excel-list"></div>
+</div></section>
+
+<section class="work alt" id="powerbi"><div class="wrap">
+  <h2>Power BI projects</h2>
+  <p class="lead">Reports and data models I've built in Power BI.</p>
+  <div id="powerbi-list"></div>
+</div></section>
+
+<style>
+#experience{padding:64px 0}
+.jobs{list-style:none;margin:26px 0 0;padding:0;border-left:3px solid var(--line)}
+.jobs li{position:relative;padding:0 0 30px 28px}
+.jobs li::before{content:"";position:absolute;left:-9px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.jobs li:first-child::before{background:var(--sun);border-color:var(--sun)}
+.jobs .when{font-size:15px;color:var(--mute)}
+.jobs h3{font-size:21px;margin:2px 0 2px}
+.jobs .org{font-weight:600;margin-bottom:6px}
+.jobs p{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:20px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.two h3{font-size:24px;margin-bottom:12px}
+.two ul{margin:0;padding-left:20px}
+.two li{margin-bottom:6px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
+</style>
+<section id="experience"><div class="wrap">
+  <h2>Where I've worked</h2>
+  <ol class="jobs" id="jobs"></ol>
+
+  <div class="two">
+    <div>
+      <h3>Education and certificates</h3>
+      <ul id="certs"></ul>
+    </div>
+    <div>
+      <h3>Tools I use</h3>
+      <div class="skills" id="skills"></div>
+      <h3 style="margin-top:28px">Languages</h3>
+      <p>French and English.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#contact{padding:72px 0;background:var(--teal);color:#fff}
+#contact h2{color:#fff}
+#contact p{color:#e6f2f2;font-size:19px}
+#contact .acts .btn{border-color:#fff;color:#fff}
+#contact .acts .btn.main{background:var(--sun);border-color:var(--sun);color:#1f2a2e}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm looking for a data analyst role in Toronto. Email is the best way to reach me.</p>
+  <div class="acts">
+    <a class="btn main" href="mailto:takougangfossig@gmail.com">takougangfossig@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/ghislain-lopez-takougang-fossi">LinkedIn</a>
+  </div>
+</div></section>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const jobs = [
+    ["Nov 2025 – Oct 2026","Data Analyst and Power BI Developer (Monitoring and Evaluation)","Concordis International · Ngaoundéré, Cameroon","Built a Power BI dashboard with 30+ KPIs covering four country programs: Cameroon, Chad, the Central African Republic and South Sudan. Harmonized data quality rules across the four teams so their results could be compared."],
+    ["Aug – Oct 2025","Data Analyst & Reporting","Action Against Hunger · Kousséri, Cameroon","Tracked internal and donor KPIs and flagged gaps to program managers. Analyzed complaints and feedback data to inform program decisions."],
+    ["May – Jul 2025","Field Data Analyst","Solidarités International · Makary, Cameroon","Coordinated field data collection, checked data quality and pulled results together for donor progress reports."],
+    ["Mar 2024 – Mar 2025","Program Data Analyst, Reporting & Data Quality","National Episcopal Conference of Cameroon · Maroua, Cameroon","Reported data for a USAID/PEPFAR-funded program in DATIM and DHIS2, and automated a Power BI dashboard covering 100+ KPIs. Trained and supervised a team of 13. Community feedback went from almost none to 160 submissions per quarter."],
+    ["Aug 2023 – Feb 2024","Data Manager","French Red Cross · Kousséri, Cameroon","Built two Power BI dashboards, designed KoboToolbox and ODK forms, set up GDPR-aligned data protection standards and mapped intervention areas in QGIS."],
+    ["Apr 2022 – Jul 2023","Data Analyst","COLIBRI · Bafoussam, Cameroon","Designed data collection tools in KoboToolbox, coordinated a field team of three, and turned statistical analyses into reports for partners, health authorities and funders."],
+    ["Nov 2019 – Feb 2022","Data Analyst & Reporting","Care For Environnement · Douala, Cameroon","Produced analyses and performance reports for management and trained local teams on monitoring tools."],
+    ["Jan 2023 – present","Lead Data Analyst (volunteer)","Inclusive Humanitarian Centre · Remote","Define KPIs, keep the data reliable, automate reporting and mentor a team of analysts."]
+  ];
+  document.getElementById("jobs").innerHTML = jobs.map(([w,t,o,d]) =>
+    `<li><div class="when">${esc(w)}</div><h3>${esc(t)}</h3><div class="org">${esc(o)}</div><p>${esc(d)}</p></li>`).join("");
+
+  const certs = [
+    "Master's in Artificial Intelligence and Data Analytics, HEC Maroc, Rabat (2024)",
+    "Microsoft PL-300 exam, Power BI Data Analyst: passed (2024)",
+    "AI and Data Analytics Program, NPower Canada (in progress)",
+    "IBM Data Analyst Professional Certificate",
+    "IBM Data Engineering Professional Certificate",
+    "Meta Database Engineer Professional Certificate",
+    "Data Analysis and Visualization with Python, Microsoft",
+    "Google Prompting Essentials"
+  ];
+  document.getElementById("certs").innerHTML = certs.map(c => `<li>${esc(c)}</li>`).join("");
+
+  const skills = ["Power BI","Excel","Power Query","VBA","SQL","Python","MySQL","PostgreSQL","Tableau","KoboToolbox","ODK","DHIS2","DATIM","QGIS"];
+  document.getElementById("skills").innerHTML = skills.map(s => `<span>${esc(s)}</span>`).join("");
+
+  // Portrait: shows images/photo.jpg once added; initials until then.
+  const pic = new Image();
+  pic.alt = "Portrait of Takougang Fossi Ghislain Lopez";
+  pic.onload = () => document.getElementById("photo").replaceChildren(pic);
+  pic.src = "images/photo.jpg";
+
+  /* ============================================================
+     MY PROJECTS — edit this list to add, change or remove projects.
+     Media types:
+       {type:"image",   label:"...", src:"images/file.png"}
+       {type:"video",   label:"...", src:"videos/file.mp4", poster:"images/file.png"}  (MP4, short, under ~20 MB)
+       {type:"youtube", label:"...", id:"YouTube video id"}  (unlisted video)
+     ============================================================ */
+  const PROJECTS = {
+    excel: [
+      {
+        id: "epi-surveillance",
+        title: "Community disease surveillance",
+        story: [
+          "Community volunteers in four health districts of Cameroon's Far North report suspected cases of measles, yellow fever, acute flaccid paralysis and other diseases. The program needed one place to see how many alerts came in, where they came from, and whether each one was investigated within 24 hours.",
+          "I built this tool in 2023, without any AI tools. It holds 1,607 alerts entered between 2022 and 2024."
+        ],
+        built: [
+          "An entry form with drop-down lists and input checks. A VBA Save button adds each case to the database.",
+          "Calculated columns for the delay between notification and investigation",
+          "A Power Pivot model and the pivot tables behind each chart",
+          "A one-page dashboard with key figures, a 24-hour investigation gauge, a district map, and alerts by disease and by month. A slicer and a timeline filter every chart at once."
+        ],
+        media: [
+          {type:"image", label:"Dashboard", src:"images/dashboard-en.png", alt:"Dashboard, English version"},
+          {type:"video", label:"Entering a case", src:"videos/epi-entry.mp4", poster:"images/form-en.png", caption:"Filling in the form and saving a case."},
+          {type:"video", label:"Filtering the dashboard", src:"videos/epi-dashboard.mp4", poster:"images/dashboard-en.png"},
+          {type:"image", label:"French version", src:"images/dashboard-fr.png", alt:"Tableau de bord, version française"}
+        ]
+      },
+      {
+        id: "cereal-bank",
+        title: "Community cereal bank",
+        story: [
+          "A community cereal bank in Cameroon's Far North sells millet, rice and sorghum at five sites in four municipalities. The team wanted to know who it was reaching: how many people, where, whether they were host, displaced or refugee households, and how much cereal they bought.",
+          "I built the original workbook in 2023, without any AI tools. It now holds 1,583 purchases dated from January to December 2023, for a total of 13,207 people. A Data source column tells real purchases apart from sample data."
+        ],
+        built: [
+          "A structured table with one row per purchase: location, cereal, date, the household head's age and sex, household type and members",
+          "A settings sheet with the weight of a koro (2.5 kg) and an assumed selling price for each cereal, used by the formulas",
+          "Calculated columns for age group, household size, season, quantity in kg, amount in FCFA, kg per person and household size class",
+          "A quality check on every row that flags missing data, a household size that doesn't match the number of men and women, or a household head who is a minor",
+          "Pivot tables and a one-page dashboard showing people reached, women and men, people with specific needs and an age pyramid of household heads, with breakdowns by municipality, household type, cereal and month. Slicers filter by department and month."
+        ],
+        media: [
+          {type:"image", label:"Dashboard", src:"images/cereal-dashboard.png", alt:"Cereal bank dashboard"},
+          {type:"video", label:"Filtering the dashboard", src:"videos/cereal-dashboard.mp4", poster:"images/cereal-dashboard.png"}
+        ]
+      }
+    ],
+    powerbi: [
+      // Add your Power BI projects here, in the same format as above.
+    ]
+  };
+
+  const play = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z"/></svg>';
+  const placeholder = (what, src) => `<div class="ph">${what} to add<code>${esc(src)}</code></div>`;
+
+  const show = (fig, cap, m) => {
+    cap.textContent = m.caption || "";
+    if (m.type === "image") {
+      const img = new Image();
+      img.alt = m.alt || m.label;
+      img.onload = () => {
+        fig.style.aspectRatio = img.naturalWidth + " / " + img.naturalHeight;
+        const link = document.createElement("a");
+        link.href = m.src; link.target = "_blank"; link.rel = "noopener"; link.title = "Open full size";
+        link.style.display = "block"; link.style.width = "100%"; link.style.height = "100%";
+        link.appendChild(img); fig.replaceChildren(link);
+      };
+      img.onerror = () => { fig.style.aspectRatio = ""; fig.innerHTML = placeholder("Screenshot", m.src); };
+      img.src = m.src;
+    } else if (m.type === "video") {
+      const v = document.createElement("video");
+      v.controls = true; v.playsInline = true; v.preload = "metadata";
+      if (m.poster) v.poster = m.poster;
+      v.setAttribute("aria-label", m.label);
+      v.onloadedmetadata = () => { if (v.videoWidth) fig.style.aspectRatio = v.videoWidth + " / " + v.videoHeight; };
+      v.onerror = () => { fig.style.aspectRatio = ""; fig.innerHTML = placeholder("Video", m.src); };
+      v.src = m.src;
+      fig.replaceChildren(v);
+    } else if (m.type === "youtube") {
+      fig.style.aspectRatio = "";
+      const f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(m.id);
+      f.title = m.label;
+      f.allow = "encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      fig.replaceChildren(f);
+    }
+  };
+
+  const render = (list, el, emptyText) => {
+    if (!list.length) { el.innerHTML = `<p class="empty">${esc(emptyText)}</p>`; return; }
+    el.innerHTML = list.map(p => `
+      <article class="case" id="${esc(p.id)}">
+        <div>
+          <h3>${esc(p.title)}</h3>
+          ${p.tools ? `<div class="tag">${esc(p.tools)}</div>` : ""}
+          ${p.story.map(t => `<p>${esc(t)}</p>`).join("")}
+          ${p.built && p.built.length ? `<h4>What I built</h4><ul>${p.built.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+          ${p.note ? `<p class="small">${esc(p.note)}</p>` : ""}
+        </div>
+        <div>
+          <div class="views" role="tablist" aria-label="${esc(p.title)}: screens and videos">
+            ${p.media.map((m, i) => `<button role="tab" aria-selected="${i === 0}" data-i="${i}">${m.type === "image" ? "" : play}${esc(m.label)}</button>`).join("")}
+          </div>
+          <figure class="shot"></figure>
+          <p class="cap"></p>
+        </div>
+      </article>`).join("");
+    list.forEach((p, k) => {
+      const art = el.children[k];
+      const fig = art.querySelector(".shot"), cap = art.querySelector(".cap");
+      const tabs = [...art.querySelectorAll(".views button")];
+      const pick = b => {
+        tabs.forEach(t => t.setAttribute("aria-selected", t === b));
+        fig.querySelectorAll("video").forEach(v => v.pause());
+        show(fig, cap, p.media[+b.dataset.i]);
+      };
+      tabs.forEach((b, i) => {
+        b.addEventListener("click", () => pick(b));
+        b.addEventListener("keydown", e => {
+          const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+          if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); pick(n); }
+        });
+      });
+      show(fig, cap, p.media[0]);
+    });
+  };
+
+  render(PROJECTS.excel, document.getElementById("excel-list"), "More Excel projects coming soon.");
+  render(PROJECTS.powerbi, document.getElementById("powerbi-list"), "The dashboards I built at work contain confidential program data, so I'm preparing anonymized versions to show here. Until then, you'll find my Power BI work in the experience section below.");
+}
+</script>
+</body>
+</html>
