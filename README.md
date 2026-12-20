@@ -1,8 +1,36 @@
-# Takougang Fossi Ghislain Lopez — Data Analyst portfolio
+# Takougang Fossi Ghislain Lopez — Data Analyst
 
-Power BI and Excel projects for health and humanitarian programs.
+I spent seven years working with NGOs in Cameroon, including the French Red Cross and Action Against Hunger. Most of that work happened in Power BI and Excel. I now live in Toronto and I'm looking for a data analyst role.
 
-## Projects
-- **Community-based epidemiological surveillance dashboard** (Excel, VBA, Power Pivot): 1,607 community alerts across 4 health districts in Cameroon's Far North, 2022–2024. English and French editions.
+This repository holds my portfolio website: the page itself, screenshots of my dashboards and a few short demo videos.
 
-The source workbooks contain confidential case-level health data and are not published. Screenshots show aggregated figures only.
+## Excel projects
+
+**Community disease surveillance**
+Community volunteers in four health districts of Cameroon's Far North report suspected cases of measles, yellow fever, acute flaccid paralysis and other diseases. I built this tool in 2023, without any AI tools. It holds 1,607 alerts entered between 2022 and 2024.
+It has an entry form with a VBA Save button, calculated columns for the delay between notification and investigation, a Power Pivot model, and a one-page dashboard with a 24-hour investigation gauge, a district map, and alerts by disease and by month. English and French versions.
+
+**Community cereal bank**
+A community cereal bank in Cameroon's Far North sells millet, rice and sorghum at five sites in four municipalities. I built the original workbook in 2023, without any AI tools. It now holds 1,583 purchases dated from January to December 2023, for a total of 13,207 people. A Data source column tells real purchases apart from sample data.
+It has a structured table, a settings sheet, calculated columns, a quality check on every row, and a dashboard with an age pyramid and breakdowns by municipality, household type, cereal and month.
+
+## Power BI projects
+
+**Community feedback and complaints**
+People served by the program could share feedback, complaints and requests through several channels, and staff recorded each one in a KoboToolbox form.
+Power Query connects directly to the KoboToolbox export. DAX measures track feedback received, resolved and pending, plus each of the eight feedback categories. The report has an overview page and a detail page.
+
+## What's in this repository
+
+```
+index.html      the website
+images/         my photo and dashboard screenshots
+videos/         short demo videos
+```
+
+To add a project, edit the `PROJECTS` list near the end of `index.html`.
+
+## Contact
+
+Email: takougangfossig@gmail.com
+LinkedIn: https://www.linkedin.com/in/ghislain-lopez-takougang-fossi
