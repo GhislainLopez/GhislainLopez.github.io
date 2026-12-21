@@ -275,6 +275,27 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
           {type:"image", label:"Details", src:"images/feedback-details.png", alt:"Feedback and complaints dashboard, detail page"},
           {type:"video", label:"Exploring the report", src:"videos/feedback-dashboard.mp4", poster:"images/feedback-overview.png"}
         ]
+      },
+      {
+        id: "humanitarian-program",
+        title: "Humanitarian program dashboard",
+        story: [
+          "A program in Cameroon's Far North ran four activities at the same time: community disease surveillance, health awareness sessions, disaster risk reduction awareness and community cereal banks. Each activity had its own sheet in a shared Excel workbook.",
+          "I brought them together in one Power BI report, so managers could follow the whole program from a single place and compare activities across health districts."
+        ],
+        built: [
+          "Power Query turns five sheets of the program workbook into activity tables and lookup tables for districts, health areas, themes and age groups",
+          "A calculated date table and 38 DAX measures, most of them kept in a dedicated measures table: alerts investigated within 24 hours, average days to investigation, people reached by awareness sessions, new and returning participants, and people reached by the cereal banks",
+          "Five pages: a home page with the key figures for each activity, one page per activity, and a correlation page",
+          "Page backgrounds designed in PowerPoint, with a side menu to move between pages",
+          "Scatter charts that compare alerts with awareness sessions by health area, and cereal purchases with the age of household heads. Bookmarks show or hide a short explanation for each chart."
+        ],
+        media: [
+          {type:"image", label:"Home", src:"images/humanitarian-home.png", alt:"Humanitarian program dashboard, home page"},
+          {type:"image", label:"Surveillance", src:"images/humanitarian-surveillance.png", alt:"Humanitarian program dashboard, surveillance page"},
+          {type:"image", label:"Correlations", src:"images/humanitarian-correlations.png", alt:"Humanitarian program dashboard, correlation page"},
+          {type:"video", label:"Navigating the report", src:"videos/humanitarian-dashboard.mp4", poster:"images/humanitarian-home.png"}
+        ]
       }
     ]
   };
