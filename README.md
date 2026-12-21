@@ -1,4 +1,4 @@
-# Takougang Fossi Ghislain Lopez, Data Analyst
+# Takougang Fossi Ghislain Lopez — Data Analyst
 
 I spent seven years working with NGOs in Cameroon, including the French Red Cross and Action Against Hunger. Most of that work happened in Power BI and Excel. I now live in Toronto and I'm looking for a data analyst role.
 
@@ -19,6 +19,10 @@ It has a structured table, a settings sheet, calculated columns, a quality check
 **Community feedback and complaints**
 People served by the program could share feedback, complaints and requests through several channels, and staff recorded each one in a KoboToolbox form.
 Power Query connects directly to the KoboToolbox export. DAX measures track feedback received, resolved and pending, plus each of the eight feedback categories. The report has an overview page and a detail page.
+
+**Humanitarian program dashboard**
+A program in Cameroon's Far North ran four activities at the same time: community disease surveillance, health awareness sessions, disaster risk reduction awareness and community cereal banks. I brought them together in one Power BI report.
+Power Query turns five sheets of the program workbook into activity and lookup tables. The model has a calculated date table and 38 DAX measures. The report has five pages, PowerPoint-designed backgrounds with a side menu, and a correlation page with bookmarks.
 
 ## What's in this repository
 
