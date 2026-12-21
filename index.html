@@ -107,7 +107,7 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
 </style>
 <section class="work" id="excel"><div class="wrap">
   <h2>Excel projects</h2>
-  <p class="lead">Excel tools I built for field programs in Cameroon.</p>
+  <p class="lead">Data-entry and reporting tools I built in Excel.</p>
   <div id="excel-list"></div>
 </div></section>
 
@@ -174,7 +174,7 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
   const jobs = [
-    ["Nov 2025 – Oct 2026","Data Analyst and Power BI Developer (Monitoring and Evaluation)","Concordis International · Ngaoundéré, Cameroon","Built a Power BI dashboard with 30+ KPIs covering four country programs: Cameroon, Chad, the Central African Republic and South Sudan. Harmonized data quality rules across the four teams so their results could be compared."],
+    ["Nov 2025 – Oct 2026","Data Analyst and Power BI Developer (Monitoring and Evaluation)","Concordis International · Ngaoundéré, Cameroon","Built a Power BI dashboard with 30+ KPIs covering four country programs: Cameroon, Chad, the Central African Republic and Sudan. Harmonized data quality rules across the four teams so their results could be compared."],
     ["Aug – Oct 2025","Data Analyst & Reporting","Action Against Hunger · Kousséri, Cameroon","Tracked internal and donor KPIs and flagged gaps to program managers. Analyzed complaints and feedback data to inform program decisions."],
     ["May – Jul 2025","Field Data Analyst","Solidarités International · Makary, Cameroon","Coordinated field data collection, checked data quality and pulled results together for donor progress reports."],
     ["Mar 2024 – Mar 2025","Program Data Analyst, Reporting & Data Quality","National Episcopal Conference of Cameroon · Maroua, Cameroon","Reported data for a USAID/PEPFAR-funded program in DATIM and DHIS2, and automated a Power BI dashboard covering 100+ KPIs. Trained and supervised a team of 13. Community feedback went from almost none to 160 submissions per quarter."],
@@ -220,7 +220,7 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
         id: "epi-surveillance",
         title: "Community disease surveillance",
         story: [
-          "Community volunteers in four health districts of Cameroon's Far North report suspected cases of measles, yellow fever, acute flaccid paralysis and other diseases. The program needed one place to see how many alerts came in, where they came from, and whether each one was investigated within 24 hours.",
+          "Community volunteers in four health districts report suspected cases of measles, yellow fever, acute flaccid paralysis and other diseases. The program needed one place to see how many alerts came in, where they came from, and whether each one was investigated within 24 hours.",
           "I built this tool in 2023, without any AI tools. It holds 1,607 alerts entered between 2022 and 2024."
         ],
         built: [
@@ -240,7 +240,7 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
         id: "cereal-bank",
         title: "Community cereal bank",
         story: [
-          "A community cereal bank in Cameroon's Far North sells millet, rice and sorghum at five sites in four municipalities. The team wanted to know who it was reaching: how many people, where, whether they were host, displaced or refugee households, and how much cereal they bought.",
+          "A community cereal bank sells millet, rice and sorghum at five sites in four municipalities. The team wanted to know who it was reaching: how many people, where, whether they were host, displaced or refugee households, and how much cereal they bought.",
           "I built the original workbook in 2023, without any AI tools. It now holds 1,583 purchases dated from January to December 2023, for a total of 13,207 people. A Data source column tells real purchases apart from sample data."
         ],
         built: [
@@ -257,6 +257,29 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
       }
     ],
     powerbi: [
+      {
+        id: "multi-country",
+        title: "Multi-country program performance",
+        story: [
+          "A program ran in four countries from seven field bases. Each country team reported its results in a shared indicator tracking table in Excel. Managers needed to see, for the whole program and for each country, whether results were keeping pace with the time already spent.",
+          "The report follows 37 indicators across the three levels of the logical framework: impact, specific objectives and outputs."
+        ],
+        built: [
+          "Power Query reshapes the Excel tracking table, whose header spans two rows of merged cells, into clean fact tables: monthly results and annual reviews with baseline, target and result",
+          "A star schema with dimensions for indicators, countries, field bases, review periods and disaggregation, and a calendar covering the four project years (July 2024 to June 2028)",
+          "72 DAX measures. Each indicator follows its own aggregation rule (flow, latest stock or highest stock), so totals are never double-counted",
+          "A pace check that compares average achievement with the share of project time already elapsed, and counts the indicators running late",
+          "Results broken down by country, locality, sex, age and sub-population",
+          "Eight pages: overall performance, impact indicators, one page per specific objective, outputs, indicators not yet measured, and data quality. The data quality page flags missing targets, missing results and breakdowns that don't add up to the total.",
+          "Detail panels and a country view that open with buttons and bookmarks, on page designs made in PowerPoint"
+        ],
+        media: [
+          {type:"image", label:"Overall performance", src:"images/multicountry-overview.png", alt:"Multi-country dashboard, overall performance page"},
+          {type:"image", label:"Specific objective", src:"images/multicountry-objective.png", alt:"Multi-country dashboard, specific objective page"},
+          {type:"image", label:"Data quality", src:"images/multicountry-quality.png", alt:"Multi-country dashboard, data quality page"},
+          {type:"video", label:"Exploring the report", src:"videos/multicountry-dashboard.mp4", poster:"images/multicountry-overview.png"}
+        ]
+      },
       {
         id: "feedback-complaints",
         title: "Community feedback and complaints",
@@ -280,7 +303,7 @@ nav a:hover,nav a:focus-visible{color:var(--teal);background:var(--soft)}
         id: "humanitarian-program",
         title: "Humanitarian program dashboard",
         story: [
-          "A program in Cameroon's Far North ran four activities at the same time: community disease surveillance, health awareness sessions, disaster risk reduction awareness and community cereal banks. Each activity had its own sheet in a shared Excel workbook.",
+          "A program ran four activities at the same time: community disease surveillance, health awareness sessions, disaster risk reduction awareness and community cereal banks. Each activity had its own sheet in a shared Excel workbook.",
           "I brought them together in one Power BI report, so managers could follow the whole program from a single place and compare activities across health districts."
         ],
         built: [
