@@ -1,4 +1,4 @@
-# Takougang Fossi Ghislain Lopez — Data Analyst
+# Takougang Fossi Ghislain Lopez, Data Analyst
 
 I spent seven years working with NGOs in Cameroon, including the French Red Cross and Action Against Hunger. Most of that work happened in Power BI and Excel. I now live in Toronto and I'm looking for a data analyst role.
 
